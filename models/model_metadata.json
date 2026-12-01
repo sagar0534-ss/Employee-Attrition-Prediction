@@ -1,0 +1,42 @@
+{
+  "model_name": "logistic_regression",
+  "feature_columns": [
+    "Age",
+    "Department",
+    "JobRole",
+    "MonthlyIncome",
+    "JobLevel",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "JobSatisfaction",
+    "EnvironmentSatisfaction",
+    "WorkLifeBalance",
+    "OverTime",
+    "BusinessTravel",
+    "DistanceFromHome",
+    "TrainingTimesLastYear",
+    "StockOptionLevel",
+    "PerformanceRating"
+  ],
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.6,
+      "precision": 0.28859060402684567,
+      "recall": 0.5308641975308642,
+      "f1": 0.3739130434782609,
+      "roc_auc": 0.6015752909420771
+    },
+    "random_forest": {
+      "accuracy": 0.7611111111111111,
+      "precision": 0.4,
+      "recall": 0.12345679012345678,
+      "f1": 0.18867924528301888,
+      "roc_auc": 0.5787424222310722
+    }
+  },
+  "risk_thresholds": {
+    "low_max": 30,
+    "medium_max": 60
+  }
+}
